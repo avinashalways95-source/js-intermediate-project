@@ -1,1 +1,1 @@
-console.log("Avinash")
+console.log("Avinash");
